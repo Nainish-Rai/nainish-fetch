@@ -1,0 +1,42 @@
+{
+  "name": "nainish-fetch",
+  "version": "0.1.0",
+  "description": "A neofetch-style terminal portfolio for Nainish Rai.",
+  "keywords": [
+    "portfolio",
+    "resume",
+    "cv",
+    "neofetch",
+    "terminal",
+    "npx",
+    "ai-agents",
+    "developer-tools"
+  ],
+  "homepage": "https://nainish.tech",
+  "bugs": {
+    "url": "https://github.com/nainish-rai/nainish-fetch/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nainish-rai/nainish-fetch.git"
+  },
+  "license": "MIT",
+  "author": "Nainish Rai <nainishrai999@gmail.com>",
+  "bin": {
+    "nainish-fetch": "bin/nainish-fetch.js",
+    "nainish": "bin/nainish-fetch.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/nainish-fetch.js",
+    "check": "node --check bin/nainish-fetch.js",
+    "test": "npm run check && node bin/nainish-fetch.js --plain > /tmp/nainish-fetch.out && node bin/nainish-fetch.js --json > /tmp/nainish-fetch.json"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
