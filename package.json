@@ -1,12 +1,14 @@
 {
-  "name": "nainish-fetch",
-  "version": "0.1.0",
-  "description": "A neofetch-style terminal portfolio for Nainish Rai.",
+  "name": "nainish",
+  "version": "0.2.0",
+  "description": "A Claude Code-inspired static TUI portfolio for Nainish Rai.",
   "keywords": [
     "portfolio",
     "resume",
     "cv",
     "neofetch",
+    "tui",
+    "ascii-art",
     "terminal",
     "npx",
     "ai-agents",
@@ -23,8 +25,8 @@
   "license": "MIT",
   "author": "Nainish Rai <nainishrai999@gmail.com>",
   "bin": {
-    "nainish-fetch": "bin/nainish-fetch.js",
-    "nainish": "bin/nainish-fetch.js"
+    "nainish": "bin/nainish-fetch.js",
+    "nainish-fetch": "bin/nainish-fetch.js"
   },
   "files": [
     "bin",

@@ -1,29 +1,47 @@
-# nainish-fetch
+# nainish
 
-A neofetch-style terminal portfolio for Nainish Rai.
+A Claude Code-inspired static TUI portfolio for Nainish Rai.
 
 ```sh
-npx nainish-fetch
+npx nainish
 ```
 
-It prints a compact terminal CV with ASCII art, proof-backed portfolio highlights,
-selected projects, links, and a direct call path.
+It prints a polished terminal CV with ASCII banner art, an ember terminal theme,
+proof-backed portfolio panels, selected projects, links, and a direct call path.
 
 ## Commands
 
 ```sh
-npx nainish-fetch
-npx nainish-fetch --links
-npx nainish-fetch --sound
-npx nainish-fetch --json
+npx nainish
+npx nainish --links
+npx nainish --sound
+npx nainish --json
 ```
 
 Use `--sound` or `NAINISH_FETCH_SOUND=1` to play a short terminal bell before
 rendering. It is off by default so the package stays polite in shared terminals.
 
+## Theme
+
+Version `0.2.0` uses a static TUI layout inspired by modern agent CLIs:
+
+- ASCII-safe framed panels for broad terminal compatibility.
+- Warm ember accents for banner hierarchy and section headers.
+- A dashboard-style split between operator profile, signals, proof, work, wins,
+  stack, and commands.
+- A dedicated agent/evals panel with the senior AI agent resume skill set:
+  tool-use agents, multi-step workflows, function calling, prompt/context design,
+  LLM evaluation, benchmark design, Elo ranking, and schema validation.
+- Highlighted company names in production proof and event names in wins when
+  rendered in a color-capable terminal.
+- A final CTA/link panel for the portfolio, booking link, GitHub, LinkedIn,
+  email, and resume.
+- Clear non-interactive behavior: it renders fast, exits cleanly, and works well
+  in `npx`, CI logs, and shared screenshots.
+
 ## Why This Exists
 
-Resumes are useful, but they are usually passive. `nainish-fetch` makes the
+Resumes are useful, but they are usually passive. `nainish` makes the
 portfolio itself a tiny developer tool:
 
 - Social currency: a terminal-native resume that is easy to share.
@@ -38,6 +56,9 @@ PDFs:
 
 - OnFinance AI production AI ingestion, API optimization, and admin dashboard work.
 - Orchids YC25 database automation agent and LLM Arena-style benchmark.
+- Senior AI agent resume skills: tool-use agents, multi-step workflows,
+  function calling, prompt/context design, LLM evaluation, benchmark design,
+  Elo ranking, schema validation, Vercel AI SDK, LangChain, OpenAI, and Gemini.
 - Haven Network product/system design and microservice ownership.
 - Monet Work RBAC, marketing, and waitlist ownership.
 - HackWithInfy 2025 grand win and Solana Foundation Breakout Hackathon result.
@@ -50,12 +71,12 @@ npm test
 node bin/nainish-fetch.js --plain
 ```
 
-## Publish Checklist
+## Publish
+
+The package is published as `nainish`, so the public command is:
 
 ```sh
-npm login
-npm publish --access public
-gh repo create nainish-fetch --public --source=. --remote=origin --push
+npx nainish
 ```
 
 ## License
